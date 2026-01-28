@@ -1,0 +1,806 @@
+Age,Race,Marital Status,T Stage ,N Stage,6th Stage,differentiate,Grade,A Stage,Tumor Size,Estrogen Status,Progesterone Status,Regional Node Examined,Reginol Node Positive,Survival Months,Status,Status_True,Status_Predicted
+51,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,15,Positive,Positive,8,1,68,0,0,0
+38,Black,Married,T1,N1,IIA,Poorly differentiated,3,Regional,18,Negative,Positive,8,2,91,0,0,0
+47,Black,Single ,T1,N1,IIA,Well differentiated,1,Regional,17,Positive,Positive,9,1,53,0,0,0
+49,White,Married,T4,N2,IIIB,Poorly differentiated,3,Distant,40,Positive,Positive,10,5,59,0,0,0
+60,Other,Widowed,T1,N1,IIA,Well differentiated,1,Regional,18,Positive,Positive,26,2,75,0,0,0
+57,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,17,Positive,Positive,23,1,87,0,0,0
+66,White,Single ,T4,N3,IIIC,Poorly differentiated,3,Distant,67,Positive,Positive,16,13,27,1,1,1
+59,White,Married,T2,N3,IIIC,Moderately differentiated,2,Regional,40,Positive,Positive,16,11,95,0,0,0
+61,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,15,Positive,Positive,14,1,93,0,0,0
+67,White,Widowed,T1,N1,IIA,Moderately differentiated,2,Regional,6,Positive,Positive,7,2,98,0,0,0
+52,White,Married,T2,N1,IIB,Well differentiated,1,Regional,48,Positive,Positive,18,1,96,0,0,0
+40,White,Married,T1,N1,IIA,Poorly differentiated,3,Regional,18,Positive,Positive,16,1,91,0,0,0
+47,White,Divorced,T2,N1,IIB,Moderately differentiated,2,Regional,35,Positive,Positive,3,1,28,1,1,0
+62,White,Married,T2,N1,IIB,Poorly differentiated,3,Regional,40,Positive,Negative,12,3,107,0,0,0
+54,White,Married,T3,N2,IIIA,Moderately differentiated,2,Regional,51,Positive,Positive,6,5,103,0,0,0
+65,White,Single ,T1,N1,IIA,Moderately differentiated,2,Regional,20,Positive,Positive,2,1,78,0,0,0
+45,White,Married,T3,N1,IIIA,Moderately differentiated,2,Regional,130,Positive,Positive,44,3,80,0,0,0
+50,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,10,Positive,Positive,2,1,78,0,0,0
+56,White,Divorced,T4,N2,IIIB,Moderately differentiated,2,Regional,35,Positive,Positive,6,5,66,0,0,0
+51,White,Married,T2,N3,IIIC,Moderately differentiated,2,Regional,42,Positive,Positive,33,33,62,0,0,0
+62,White,Married,T2,N2,IIIA,Moderately differentiated,2,Regional,23,Positive,Negative,34,9,90,1,1,0
+64,Black,Divorced,T3,N3,IIIC,Poorly differentiated,3,Regional,65,Positive,Positive,30,21,41,1,1,1
+55,White,Single ,T1,N2,IIIA,Moderately differentiated,2,Regional,15,Positive,Positive,9,9,51,0,0,0
+60,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,10,Positive,Positive,33,1,53,0,0,0
+60,White,Divorced,T3,N3,IIIC,Moderately differentiated,2,Regional,75,Positive,Positive,30,28,56,1,1,0
+51,White,Single ,T1,N2,IIIA,Moderately differentiated,2,Regional,19,Positive,Positive,26,4,90,0,0,0
+63,White,Single ,T1,N1,IIA,Well differentiated,1,Regional,19,Positive,Positive,6,2,17,1,1,1
+56,White,Married,T2,N2,IIIA,Moderately differentiated,2,Regional,28,Positive,Positive,18,8,70,0,0,0
+47,White,Married,T2,N1,IIB,Poorly differentiated,3,Regional,24,Positive,Negative,32,1,81,0,0,0
+47,White,Married,T1,N1,IIA,Well differentiated,1,Regional,16,Positive,Positive,3,1,76,0,0,0
+66,Other,Married,T1,N1,IIA,Moderately differentiated,2,Regional,17,Positive,Negative,21,1,68,0,0,0
+56,White,Married,T1,N2,IIIA,Moderately differentiated,2,Regional,20,Positive,Positive,12,7,74,0,0,0
+52,White,Divorced,T2,N1,IIB,Moderately differentiated,2,Regional,21,Positive,Positive,17,3,105,0,0,0
+47,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,30,Positive,Positive,15,1,79,0,0,0
+59,White,Married,T2,N2,IIIA,Moderately differentiated,2,Regional,45,Positive,Positive,8,5,69,0,0,0
+63,White,Married,T2,N2,IIIA,Moderately differentiated,2,Regional,35,Positive,Positive,21,5,3,1,1,1
+54,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,16,Positive,Positive,21,1,64,0,0,0
+46,White,Married,T2,N3,IIIC,Poorly differentiated,3,Regional,40,Negative,Negative,12,11,71,0,0,0
+66,White,Married,T3,N1,IIIA,Poorly differentiated,3,Regional,58,Positive,Negative,28,2,43,1,1,1
+59,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,6,Positive,Negative,13,1,106,0,0,0
+56,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,17,Positive,Positive,12,1,85,0,0,0
+55,White,Married,T2,N3,IIIC,Poorly differentiated,3,Regional,43,Positive,Positive,14,14,13,1,1,1
+45,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,19,Positive,Negative,10,3,98,0,0,0
+46,White,Divorced,T2,N1,IIB,Poorly differentiated,3,Regional,50,Positive,Negative,13,1,74,0,0,0
+64,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,6,Positive,Positive,15,2,65,0,0,0
+50,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,22,Positive,Positive,8,1,85,0,0,0
+54,White,Widowed,T1,N1,IIA,Poorly differentiated,3,Regional,12,Negative,Negative,1,1,62,0,0,0
+50,White,Married,T1,N2,IIIA,Moderately differentiated,2,Regional,11,Positive,Negative,9,6,64,0,0,0
+37,White,Married,T2,N2,IIIA,Moderately differentiated,2,Regional,40,Positive,Positive,13,8,103,0,0,0
+59,White,Divorced,T2,N1,IIB,Well differentiated,1,Regional,30,Positive,Positive,21,2,82,0,0,0
+53,White,Divorced,T2,N3,IIIC,Moderately differentiated,2,Distant,24,Positive,Positive,41,37,73,0,0,0
+66,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,15,Positive,Positive,18,2,87,0,0,0
+52,White,Married,T3,N3,IIIC,Poorly differentiated,3,Regional,52,Positive,Positive,20,11,52,0,0,0
+69,White,Divorced,T1,N2,IIIA,Moderately differentiated,2,Regional,10,Positive,Positive,11,4,48,0,0,0
+56,White,Divorced,T3,N2,IIIA,Moderately differentiated,2,Regional,60,Positive,Positive,17,5,95,0,0,0
+55,White,Married,T3,N1,IIIA,Moderately differentiated,2,Regional,63,Positive,Negative,14,1,64,0,0,0
+40,Black,Married,T1,N2,IIIA,Poorly differentiated,3,Regional,16,Negative,Negative,16,4,77,0,0,0
+50,White,Divorced,T2,N1,IIB,Moderately differentiated,2,Regional,47,Positive,Positive,23,1,58,0,0,0
+56,White,Single ,T1,N1,IIA,Moderately differentiated,2,Regional,18,Positive,Positive,14,1,102,0,0,0
+37,White,Married,T3,N1,IIIA,Moderately differentiated,2,Regional,52,Positive,Positive,19,3,80,0,0,0
+41,White,Married,T3,N3,IIIC,Poorly differentiated,3,Regional,65,Negative,Negative,27,16,36,1,1,1
+38,Other,Divorced,T1,N1,IIA,Moderately differentiated,2,Regional,20,Positive,Positive,6,1,88,1,1,0
+65,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,17,Positive,Positive,12,2,65,0,0,0
+65,White,Married,T2,N1,IIB,Poorly differentiated,3,Regional,27,Positive,Positive,20,3,41,1,1,1
+42,White,Married,T1,N2,IIIA,Moderately differentiated,2,Regional,16,Positive,Positive,28,4,73,0,0,0
+50,White,Married,T2,N2,IIIA,Well differentiated,1,Regional,35,Positive,Positive,16,5,52,0,0,0
+64,White,Married,T3,N1,IIIA,Moderately differentiated,2,Regional,85,Positive,Negative,15,1,55,0,0,0
+58,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,27,Positive,Negative,2,1,81,0,0,0
+68,White,Married,T1,N1,IIA,Well differentiated,1,Regional,15,Negative,Negative,10,1,102,0,0,0
+57,White,Married,T2,N1,IIB,Well differentiated,1,Regional,25,Positive,Positive,19,1,102,0,0,0
+51,White,Married,T2,N1,IIB,Poorly differentiated,3,Regional,27,Positive,Positive,4,1,71,0,0,0
+68,White,Married,T2,N1,IIB,Well differentiated,1,Regional,21,Positive,Positive,7,3,62,0,0,0
+59,Other,Married,T2,N2,IIIA,Moderately differentiated,2,Regional,25,Positive,Positive,10,4,96,0,0,0
+64,White,Single ,T1,N1,IIA,Moderately differentiated,2,Regional,15,Positive,Positive,30,1,100,0,0,0
+51,White,Married,T2,N1,IIB,Poorly differentiated,3,Regional,32,Positive,Negative,20,7,77,0,0,0
+69,White,Widowed,T3,N2,IIIA,Moderately differentiated,2,Regional,100,Positive,Negative,16,6,91,0,0,0
+46,Black,Married,T2,N1,IIB,Well differentiated,1,Regional,30,Positive,Positive,19,2,72,0,0,0
+63,White,Divorced,T2,N1,IIB,Moderately differentiated,2,Regional,25,Positive,Positive,17,1,58,0,0,0
+55,White,Widowed,T2,N1,IIB,Well differentiated,1,Regional,22,Positive,Positive,20,2,57,0,0,0
+55,Other,Married,T2,N3,IIIC,Moderately differentiated,2,Regional,30,Positive,Negative,26,26,79,0,0,0
+58,White,Divorced,T2,N1,IIB,Moderately differentiated,2,Regional,25,Positive,Positive,8,3,61,0,0,0
+55,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,25,Negative,Negative,13,1,105,0,0,0
+55,White,Divorced,T2,N2,IIIA,Poorly differentiated,3,Regional,22,Positive,Positive,8,4,96,0,0,0
+47,White,Divorced,T2,N1,IIB,Poorly differentiated,3,Regional,24,Positive,Positive,13,2,95,0,0,0
+48,White,Married,T2,N1,IIB,Well differentiated,1,Regional,40,Positive,Positive,15,13,60,0,0,0
+49,White,Divorced,T3,N3,IIIC,Poorly differentiated,3,Regional,90,Negative,Negative,20,19,67,1,1,0
+48,White,Single ,T1,N1,IIA,Moderately differentiated,2,Regional,15,Positive,Positive,19,3,99,0,0,0
+42,Other,Married,T3,N2,IIIA,Well differentiated,1,Regional,70,Positive,Positive,9,4,97,0,0,0
+43,White,Married,T2,N2,IIIA,Poorly differentiated,3,Regional,40,Positive,Positive,14,5,99,0,0,0
+57,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,32,Positive,Positive,14,3,95,0,0,0
+60,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,11,Positive,Positive,14,1,52,0,0,0
+53,White,Divorced,T1,N2,IIIA,Moderately differentiated,2,Regional,6,Positive,Positive,51,9,63,0,0,0
+53,Other,Married,T1,N1,IIA,Well differentiated,1,Regional,15,Positive,Positive,23,2,49,0,0,0
+55,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,12,Positive,Positive,17,2,77,0,0,0
+55,White,Married,T2,N3,IIIC,Poorly differentiated,3,Regional,45,Negative,Negative,14,13,90,0,0,0
+55,White,Married,T2,N2,IIIA,Well differentiated,1,Regional,40,Positive,Positive,9,4,76,0,0,0
+53,White,Single ,T1,N1,IIA,Moderately differentiated,2,Regional,20,Positive,Positive,11,1,102,0,0,0
+48,White,Married,T1,N1,IIA,Well differentiated,1,Regional,10,Negative,Positive,3,1,98,0,0,0
+59,White,Divorced,T1,N3,IIIC,Poorly differentiated,3,Regional,12,Positive,Positive,25,24,9,1,1,1
+62,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,21,Positive,Positive,19,1,55,0,0,0
+65,White,Divorced,T2,N3,IIIC,Moderately differentiated,2,Regional,35,Positive,Positive,15,15,60,1,1,0
+46,White,Single ,T1,N1,IIA,Moderately differentiated,2,Regional,13,Positive,Positive,25,1,107,0,0,0
+47,White,Single ,T2,N1,IIB,Moderately differentiated,2,Regional,31,Positive,Positive,16,1,104,0,0,0
+55,White,Single ,T1,N2,IIIA,Moderately differentiated,2,Regional,20,Positive,Positive,20,7,81,1,1,0
+53,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,26,Positive,Positive,6,1,62,0,0,0
+49,Black,Single ,T3,N1,IIIA,Poorly differentiated,3,Regional,70,Positive,Positive,11,1,51,0,0,0
+53,White,Married,T4,N2,IIIB,Poorly differentiated,3,Distant,94,Positive,Positive,8,5,71,0,0,0
+54,Other,Married,T1,N1,IIA,Moderately differentiated,2,Regional,19,Positive,Positive,13,2,54,0,0,0
+60,White,Married,T3,N1,IIIA,Poorly differentiated,3,Regional,80,Positive,Positive,12,2,92,0,0,0
+64,White,Divorced,T2,N1,IIB,Moderately differentiated,2,Regional,22,Positive,Positive,28,3,66,0,0,0
+62,White,Single ,T2,N3,IIIC,Moderately differentiated,2,Regional,25,Positive,Negative,17,14,69,0,0,0
+60,Other,Married,T2,N2,IIIA,Moderately differentiated,2,Regional,30,Positive,Positive,14,9,86,1,1,0
+56,Other,Married,T1,N3,IIIC,Moderately differentiated,2,Regional,13,Positive,Negative,16,12,80,0,0,0
+57,White,Single ,T3,N1,IIIA,Poorly differentiated,3,Regional,70,Positive,Positive,5,3,66,0,0,0
+38,Other,Married,T2,N1,IIB,Moderately differentiated,2,Regional,34,Positive,Positive,7,1,88,0,0,0
+57,White,Married,T4,N3,IIIC,Poorly differentiated,3,Distant,85,Positive,Positive,31,18,41,0,0,1
+46,White,Divorced,T2,N3,IIIC,Moderately differentiated,2,Regional,30,Positive,Positive,28,19,104,0,0,0
+61,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,14,Positive,Positive,29,1,66,0,0,0
+36,White,Single ,T2,N1,IIB,Well differentiated,1,Regional,45,Positive,Positive,2,1,53,0,0,0
+64,Black,Divorced,T2,N2,IIIA,Moderately differentiated,2,Regional,21,Positive,Positive,27,4,101,0,0,0
+38,White,Widowed,T3,N3,IIIC,Poorly differentiated,3,Regional,81,Positive,Positive,12,10,81,1,1,0
+64,White,Single ,T3,N3,IIIC,Poorly differentiated,3,Regional,55,Positive,Negative,12,11,7,1,1,1
+69,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,18,Positive,Positive,20,1,60,0,0,0
+58,White,Married,T2,N2,IIIA,Poorly differentiated,3,Regional,50,Negative,Negative,14,4,19,1,1,1
+49,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,20,Positive,Positive,6,1,56,0,0,0
+53,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,20,Negative,Negative,11,1,66,0,0,0
+56,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,13,Positive,Positive,14,1,62,0,0,0
+54,White,Single ,T1,N1,IIA,Well differentiated,1,Regional,14,Positive,Positive,2,1,97,0,0,0
+49,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,42,Positive,Positive,5,3,99,0,0,0
+43,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,15,Positive,Positive,4,1,53,0,0,0
+67,White,Married,T1,N2,IIIA,Well differentiated,1,Regional,19,Positive,Positive,5,5,54,0,0,0
+48,Other,Married,T1,N1,IIA,Moderately differentiated,2,Regional,20,Positive,Positive,6,1,106,0,0,0
+62,Black,Married,T1,N1,IIA,Moderately differentiated,2,Regional,15,Positive,Positive,8,1,51,0,0,0
+57,White,Married,T3,N3,IIIC,Moderately differentiated,2,Regional,51,Positive,Positive,26,17,66,0,0,0
+55,White,Married,T2,N3,IIIC,Poorly differentiated,3,Regional,25,Negative,Negative,17,12,22,1,1,1
+57,White,Married,T2,N1,IIB,Poorly differentiated,3,Regional,39,Positive,Positive,18,3,64,0,0,0
+51,White,Divorced,T2,N3,IIIC,Poorly differentiated,3,Distant,40,Positive,Negative,10,1,47,1,1,1
+67,White,Married,T2,N3,IIIC,Well differentiated,1,Regional,50,Positive,Positive,21,19,72,0,0,0
+51,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,18,Positive,Positive,14,2,103,0,0,0
+68,Black,Married,T2,N2,IIIA,Poorly differentiated,3,Regional,50,Positive,Positive,11,4,55,1,1,0
+65,Other,Widowed,T1,N2,IIIA,Well differentiated,1,Regional,6,Positive,Positive,11,5,69,0,0,0
+69,White,Married,T1,N2,IIIA,Moderately differentiated,2,Regional,18,Positive,Positive,15,8,75,0,0,0
+59,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,19,Positive,Positive,9,3,75,0,0,0
+47,White,Divorced,T1,N1,IIA,Moderately differentiated,2,Regional,15,Positive,Positive,43,2,80,0,0,0
+57,White,Married,T3,N3,IIIC,Moderately differentiated,2,Regional,90,Positive,Negative,18,10,100,0,0,0
+35,White,Married,T1,N1,IIA,Poorly differentiated,3,Regional,10,Positive,Positive,14,1,83,0,0,0
+65,White,Married,T2,N1,IIB,Well differentiated,1,Regional,21,Positive,Negative,20,1,67,1,1,0
+38,White,Married,T3,N1,IIIA,Undifferentiated, anaplastic; Grade IV,Regional,70,Positive,Positive,10,1,102,0,0,0
+63,White,Divorced,T2,N1,IIB,Moderately differentiated,2,Regional,30,Positive,Positive,8,1,78,0,0,0
+32,White,Single ,T2,N1,IIB,Poorly differentiated,3,Regional,30,Negative,Negative,3,1,17,1,1,1
+51,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,9,Positive,Positive,10,1,63,0,0,0
+55,White,Divorced,T3,N1,IIIA,Moderately differentiated,2,Regional,65,Positive,Negative,29,1,65,0,0,0
+39,Other,Married,T2,N1,IIB,Poorly differentiated,3,Regional,30,Positive,Positive,12,1,54,0,0,0
+68,White,Divorced,T2,N1,IIB,Moderately differentiated,2,Regional,22,Positive,Positive,16,2,84,0,0,0
+62,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,12,Positive,Positive,5,1,94,0,0,0
+48,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,20,Positive,Positive,4,1,55,0,0,0
+40,Other,Married,T3,N1,IIIA,Moderately differentiated,2,Regional,55,Positive,Positive,19,4,53,0,0,0
+63,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,21,Positive,Positive,2,1,54,0,0,0
+54,White,Divorced,T2,N2,IIIA,Well differentiated,1,Regional,31,Positive,Positive,16,4,61,0,0,0
+35,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,15,Positive,Positive,5,1,52,0,0,0
+43,White,Married,T2,N1,IIB,Poorly differentiated,3,Regional,23,Positive,Positive,16,2,103,0,0,0
+67,White,Widowed,T1,N1,IIA,Moderately differentiated,2,Regional,11,Positive,Positive,6,1,53,0,0,0
+64,Black,Widowed,T2,N3,IIIC,Poorly differentiated,3,Regional,38,Positive,Positive,23,12,102,0,0,0
+43,White,Divorced,T3,N3,IIIC,Moderately differentiated,2,Regional,55,Positive,Positive,16,10,84,1,1,0
+62,White,Single ,T2,N2,IIIA,Moderately differentiated,2,Regional,21,Positive,Positive,20,5,70,0,0,0
+50,White,Single ,T2,N2,IIIA,Poorly differentiated,3,Regional,25,Positive,Positive,15,4,90,0,0,0
+51,White,Divorced,T2,N3,IIIC,Poorly differentiated,3,Regional,28,Positive,Negative,18,18,24,1,1,1
+63,White,Married,T3,N3,IIIC,Poorly differentiated,3,Regional,95,Positive,Positive,22,12,95,0,0,0
+66,Other,Divorced,T2,N1,IIB,Moderately differentiated,2,Regional,24,Positive,Positive,16,2,87,0,0,0
+59,White,Married,T3,N2,IIIA,Moderately differentiated,2,Regional,120,Positive,Positive,9,9,52,0,0,0
+37,White,Married,T3,N3,IIIC,Moderately differentiated,2,Regional,52,Positive,Positive,17,12,15,1,1,1
+42,White,Married,T2,N2,IIIA,Moderately differentiated,2,Regional,25,Positive,Positive,8,5,34,1,1,1
+34,White,Married,T1,N1,IIA,Poorly differentiated,3,Regional,15,Positive,Positive,11,1,69,0,0,0
+43,Other,Married,T2,N1,IIB,Moderately differentiated,2,Regional,36,Positive,Positive,12,2,95,0,0,0
+63,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,14,Positive,Positive,22,1,99,0,0,0
+45,White,Married,T1,N1,IIA,Poorly differentiated,3,Regional,20,Negative,Negative,17,2,101,0,0,0
+55,White,Married,T1,N2,IIIA,Moderately differentiated,2,Regional,19,Positive,Positive,24,6,87,0,0,0
+66,White,Divorced,T1,N2,IIIA,Moderately differentiated,2,Regional,5,Positive,Positive,13,5,81,1,1,0
+40,White,Married,T1,N2,IIIA,Moderately differentiated,2,Regional,15,Positive,Positive,12,6,60,0,0,0
+65,White,Married,T2,N2,IIIA,Moderately differentiated,2,Regional,24,Negative,Negative,7,5,80,0,0,0
+57,White,Married,T4,N3,IIIC,Moderately differentiated,2,Regional,50,Positive,Negative,16,15,77,1,1,0
+45,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,36,Positive,Positive,17,2,65,0,0,0
+51,White,Single ,T2,N1,IIB,Poorly differentiated,3,Regional,40,Negative,Negative,15,3,39,1,1,1
+48,Black,Divorced,T2,N1,IIB,Poorly differentiated,3,Regional,30,Positive,Positive,14,2,74,0,0,0
+63,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,17,Positive,Negative,16,1,39,1,1,1
+54,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,28,Positive,Positive,32,3,59,0,0,0
+49,White,Married,T1,N1,IIA,Poorly differentiated,3,Regional,20,Positive,Positive,15,1,63,0,0,0
+55,White,Married,T2,N2,IIIA,Moderately differentiated,2,Regional,40,Positive,Positive,12,12,72,0,0,0
+62,White,Single ,T2,N1,IIB,Moderately differentiated,2,Regional,40,Positive,Negative,3,1,88,0,0,0
+45,White,Divorced,T3,N1,IIIA,Poorly differentiated,3,Regional,51,Positive,Positive,11,3,63,1,1,0
+59,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,34,Positive,Positive,10,3,81,0,0,0
+55,Other,Married,T2,N1,IIB,Moderately differentiated,2,Regional,25,Negative,Negative,3,1,77,0,0,0
+61,White,Divorced,T2,N1,IIB,Moderately differentiated,2,Regional,30,Positive,Positive,15,1,107,0,0,0
+49,White,Divorced,T2,N3,IIIC,Poorly differentiated,3,Regional,50,Positive,Negative,12,12,6,1,1,1
+62,White,Single ,T3,N2,IIIA,Moderately differentiated,2,Regional,75,Positive,Positive,16,7,55,0,0,0
+63,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,25,Positive,Positive,16,2,70,0,0,0
+40,White,Married,T3,N1,IIIA,Moderately differentiated,2,Regional,60,Negative,Negative,17,1,89,0,0,0
+34,White,Married,T2,N1,IIB,Poorly differentiated,3,Regional,30,Positive,Positive,1,1,74,0,0,0
+66,White,Divorced,T2,N2,IIIA,Moderately differentiated,2,Regional,50,Positive,Positive,8,6,97,0,0,0
+66,White,Married,T1,N2,IIIA,Poorly differentiated,3,Regional,12,Positive,Positive,12,6,59,0,0,0
+56,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,8,Positive,Positive,3,1,54,0,0,0
+55,White,Married,T1,N1,IIA,Well differentiated,1,Regional,15,Positive,Positive,24,3,9,0,0,1
+35,White,Divorced,T2,N2,IIIA,Poorly differentiated,3,Regional,28,Positive,Positive,23,4,79,0,0,0
+48,Other,Married,T2,N2,IIIA,Poorly differentiated,3,Regional,42,Positive,Positive,16,6,15,0,0,1
+42,White,Married,T2,N2,IIIA,Moderately differentiated,2,Regional,30,Positive,Positive,11,5,38,0,0,1
+59,White,Single ,T1,N1,IIA,Moderately differentiated,2,Regional,15,Positive,Positive,24,3,71,0,0,0
+60,White,Married,T2,N1,IIB,Well differentiated,1,Regional,25,Positive,Positive,14,1,103,0,0,0
+53,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,31,Positive,Positive,23,17,79,1,1,0
+52,Other,Married,T2,N1,IIB,Moderately differentiated,2,Regional,48,Positive,Positive,5,1,54,0,0,0
+64,Black,Married,T1,N1,IIA,Poorly differentiated,3,Regional,13,Negative,Negative,17,2,84,0,0,0
+63,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,33,Positive,Positive,14,3,63,0,0,0
+66,White,Married,T3,N2,IIIA,Moderately differentiated,2,Regional,65,Positive,Positive,20,6,6,1,1,1
+52,White,Married,T2,N3,IIIC,Poorly differentiated,3,Regional,43,Negative,Negative,23,5,66,0,0,0
+49,Other,Married,T2,N2,IIIA,Poorly differentiated,3,Regional,25,Positive,Positive,23,5,70,0,0,0
+53,White,Married,T2,N2,IIIA,Moderately differentiated,2,Regional,45,Positive,Positive,16,5,95,0,0,0
+42,White,Single ,T1,N1,IIA,Well differentiated,1,Regional,14,Positive,Positive,11,1,72,0,0,0
+57,White,Married,T3,N1,IIIA,Moderately differentiated,2,Regional,51,Positive,Positive,19,2,68,0,0,0
+56,Other,Married,T2,N3,IIIC,Poorly differentiated,3,Regional,38,Positive,Positive,12,11,107,0,0,0
+67,White,Married,T1,N1,IIA,Well differentiated,1,Regional,12,Positive,Positive,12,1,99,0,0,0
+47,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,12,Positive,Positive,23,1,81,0,0,0
+65,White,Married,T3,N2,IIIA,Moderately differentiated,2,Regional,55,Positive,Positive,14,8,106,0,0,0
+43,Other,Married,T2,N1,IIB,Moderately differentiated,2,Regional,25,Positive,Positive,5,1,98,0,0,0
+48,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,17,Positive,Positive,19,1,85,0,0,0
+44,Other,Married,T1,N1,IIA,Poorly differentiated,3,Regional,14,Positive,Positive,19,1,68,0,0,0
+59,White,Married,T2,N2,IIIA,Moderately differentiated,2,Regional,30,Positive,Positive,18,4,11,0,0,1
+49,White,Married,T1,N2,IIIA,Moderately differentiated,2,Regional,15,Positive,Negative,11,8,94,0,0,0
+56,Black,Married,T2,N1,IIB,Poorly differentiated,3,Regional,21,Positive,Positive,21,2,82,0,0,0
+35,White,Married,T3,N3,IIIC,Poorly differentiated,3,Regional,80,Positive,Positive,12,12,99,0,0,0
+58,White,Married,T2,N2,IIIA,Moderately differentiated,2,Regional,45,Positive,Positive,14,4,75,0,0,0
+50,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,15,Positive,Positive,15,1,73,0,0,0
+62,White,Married,T2,N1,IIB,Poorly differentiated,3,Regional,25,Positive,Positive,18,1,88,0,0,0
+68,White,Divorced,T1,N1,IIA,Moderately differentiated,2,Regional,15,Positive,Negative,16,2,74,0,0,0
+47,White,Divorced,T1,N2,IIIA,Moderately differentiated,2,Regional,13,Positive,Positive,13,4,64,0,0,0
+57,White,Married,T4,N1,IIIB,Poorly differentiated,3,Regional,30,Positive,Positive,14,1,50,0,0,0
+50,Black,Married,T1,N1,IIA,Moderately differentiated,2,Regional,20,Positive,Positive,9,3,104,0,0,0
+46,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,22,Positive,Positive,9,1,104,0,0,0
+63,Other,Single ,T1,N2,IIIA,Poorly differentiated,3,Regional,15,Negative,Negative,18,8,58,0,0,0
+60,Other,Married,T3,N1,IIIA,Moderately differentiated,2,Regional,55,Positive,Positive,25,2,89,0,0,0
+58,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,22,Positive,Positive,12,1,60,0,0,0
+59,White,Married,T1,N1,IIA,Well differentiated,1,Regional,14,Positive,Positive,2,1,97,0,0,0
+59,White,Married,T2,N3,IIIC,Poorly differentiated,3,Regional,25,Positive,Positive,19,16,84,1,1,0
+42,White,Married,T3,N3,IIIC,Moderately differentiated,2,Regional,80,Positive,Positive,11,11,79,0,0,0
+42,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,10,Positive,Positive,10,1,99,0,0,0
+55,White,Married,T2,N1,IIB,Well differentiated,1,Regional,35,Negative,Negative,4,4,23,1,1,1
+34,White,Single ,T2,N2,IIIA,Poorly differentiated,3,Regional,35,Positive,Positive,10,5,64,0,0,0
+59,White,Divorced,T1,N1,IIA,Poorly differentiated,3,Regional,18,Positive,Positive,2,1,82,0,0,0
+46,White,Married,T2,N3,IIIC,Moderately differentiated,2,Distant,40,Positive,Positive,19,19,61,1,1,0
+64,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,20,Positive,Positive,2,1,84,0,0,0
+54,White,Single ,T3,N2,IIIA,Moderately differentiated,2,Regional,51,Positive,Positive,6,5,104,0,0,0
+53,White,Divorced,T1,N1,IIA,Moderately differentiated,2,Regional,9,Negative,Negative,4,2,107,0,0,0
+67,White,Married,T1,N1,IIA,Well differentiated,1,Regional,12,Positive,Positive,5,1,103,0,0,0
+58,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,33,Negative,Negative,17,2,35,1,1,1
+49,White,Divorced,T1,N1,IIA,Well differentiated,1,Regional,12,Positive,Negative,2,1,62,0,0,0
+57,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,11,Positive,Positive,6,1,63,0,0,0
+64,White,Married,T1,N1,IIA,Poorly differentiated,3,Regional,20,Positive,Positive,15,1,94,0,0,0
+56,Black,Married,T3,N1,IIIA,Moderately differentiated,2,Regional,80,Positive,Positive,23,1,58,0,0,0
+51,White,Single ,T1,N1,IIA,Moderately differentiated,2,Regional,2,Positive,Positive,19,2,50,0,0,0
+53,White,Married,T1,N2,IIIA,Poorly differentiated,3,Regional,9,Negative,Negative,13,5,107,0,0,0
+49,White,Married,T1,N1,IIA,Well differentiated,1,Regional,7,Positive,Positive,18,2,93,0,0,0
+67,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,15,Positive,Positive,22,1,96,0,0,0
+64,White,Married,T2,N3,IIIC,Moderately differentiated,2,Regional,25,Positive,Positive,16,16,35,1,1,1
+47,White,Married,T3,N1,IIIA,Moderately differentiated,2,Regional,84,Positive,Positive,3,1,102,0,0,0
+51,White,Married,T4,N3,IIIC,Poorly differentiated,3,Regional,90,Positive,Positive,15,15,80,0,0,0
+62,White,Divorced,T1,N1,IIA,Moderately differentiated,2,Regional,8,Positive,Positive,1,1,107,0,0,0
+51,White,Married,T3,N2,IIIA,Moderately differentiated,2,Regional,53,Positive,Positive,28,5,69,0,0,0
+58,Black,Married,T1,N2,IIIA,Well differentiated,1,Regional,17,Positive,Positive,19,7,91,0,0,0
+49,White,Single ,T2,N3,IIIC,Poorly differentiated,3,Regional,40,Negative,Negative,18,16,6,1,1,1
+53,White,Single ,T2,N1,IIB,Well differentiated,1,Regional,35,Positive,Positive,11,2,88,0,0,0
+49,Black,Separated,T1,N3,IIIC,Well differentiated,1,Distant,12,Positive,Positive,16,10,14,1,1,1
+45,Other,Married,T1,N1,IIA,Moderately differentiated,2,Regional,17,Positive,Positive,6,1,107,0,0,0
+49,White,Married,T3,N1,IIIA,Moderately differentiated,2,Regional,70,Positive,Negative,2,2,105,0,0,0
+67,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,42,Positive,Positive,15,2,82,0,0,0
+36,White,Married,T2,N2,IIIA,Moderately differentiated,2,Regional,32,Positive,Positive,5,1,75,0,0,0
+59,White,Married,T3,N1,IIIA,Moderately differentiated,2,Regional,60,Positive,Positive,2,1,49,0,0,0
+55,White,Single ,T2,N1,IIB,Poorly differentiated,3,Regional,30,Positive,Negative,6,2,85,0,0,0
+41,White,Single ,T2,N2,IIIA,Poorly differentiated,3,Regional,28,Positive,Positive,36,4,29,1,1,1
+53,White,Divorced,T3,N1,IIIA,Moderately differentiated,2,Regional,100,Positive,Negative,20,1,107,0,0,0
+62,White,Single ,T1,N1,IIA,Poorly differentiated,3,Regional,16,Positive,Positive,1,1,37,0,0,1
+55,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,18,Positive,Positive,30,1,80,0,0,0
+63,Black,Married,T2,N2,IIIA,Well differentiated,1,Regional,27,Positive,Positive,16,7,106,0,0,0
+33,White,Single ,T1,N2,IIIA,Moderately differentiated,2,Regional,16,Positive,Positive,16,8,99,0,0,0
+65,White,Married,T1,N1,IIA,Well differentiated,1,Regional,8,Positive,Positive,2,1,48,0,0,0
+52,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,2,Positive,Positive,4,1,94,0,0,0
+61,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,25,Positive,Positive,25,3,97,0,0,0
+58,White,Married,T2,N2,IIIA,Moderately differentiated,2,Regional,30,Positive,Positive,10,4,49,0,0,0
+54,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,24,Positive,Positive,1,1,55,0,0,0
+41,White,Married,T2,N2,IIIA,Moderately differentiated,2,Regional,26,Positive,Positive,11,7,75,0,0,0
+54,White,Married,T2,N2,IIIA,Well differentiated,1,Regional,31,Positive,Positive,11,6,48,0,0,0
+45,Black,Single ,T2,N1,IIB,Poorly differentiated,3,Regional,35,Positive,Positive,31,1,67,0,0,0
+42,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,17,Positive,Positive,36,3,57,0,0,0
+66,White,Married,T2,N2,IIIA,Poorly differentiated,3,Regional,23,Positive,Positive,10,5,93,0,0,0
+52,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,12,Positive,Positive,20,3,69,0,0,0
+60,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,40,Positive,Positive,19,3,88,0,0,0
+55,Other,Married,T1,N1,IIA,Moderately differentiated,2,Regional,19,Negative,Positive,1,1,101,0,0,0
+67,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,13,Positive,Positive,10,1,65,0,0,0
+46,White,Single ,T3,N2,IIIA,Moderately differentiated,2,Regional,65,Positive,Positive,21,6,85,0,0,0
+54,White,Married,T1,N1,IIA,Well differentiated,1,Regional,7,Positive,Positive,8,2,22,0,0,0
+48,White,Married,T2,N1,IIB,Poorly differentiated,3,Regional,35,Positive,Positive,15,3,91,0,0,0
+62,White,Widowed,T2,N1,IIB,Moderately differentiated,2,Regional,34,Positive,Negative,14,2,102,0,0,0
+43,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,18,Positive,Positive,6,1,73,0,0,0
+60,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,20,Positive,Negative,6,1,93,0,0,0
+43,White,Married,T2,N1,IIB,Poorly differentiated,3,Regional,40,Positive,Positive,4,2,99,0,0,0
+50,White,Married,T3,N1,IIIA,Well differentiated,1,Regional,60,Positive,Positive,1,1,92,0,0,0
+58,White,Married,T1,N2,IIIA,Poorly differentiated,3,Regional,17,Positive,Positive,19,4,66,0,0,0
+41,Other,Married,T2,N1,IIB,Moderately differentiated,2,Regional,38,Positive,Positive,25,3,67,0,0,0
+57,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,2,Positive,Negative,16,1,74,0,0,0
+63,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,13,Positive,Positive,14,2,53,0,0,0
+68,White,Married,T1,N1,IIA,Poorly differentiated,3,Regional,14,Positive,Positive,6,2,104,0,0,0
+69,White,Married,T2,N1,IIB,Poorly differentiated,3,Regional,25,Positive,Positive,17,2,82,0,0,0
+53,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,15,Negative,Negative,2,2,83,0,0,0
+46,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,20,Positive,Positive,6,2,58,0,0,0
+59,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,4,Positive,Positive,4,1,52,0,0,0
+42,White,Separated,T1,N1,IIA,Moderately differentiated,2,Regional,20,Positive,Positive,26,3,75,0,0,0
+54,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,40,Positive,Positive,13,1,53,0,0,0
+62,White,Married,T2,N2,IIIA,Moderately differentiated,2,Regional,32,Positive,Positive,6,5,87,0,0,0
+50,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,43,Positive,Positive,13,1,96,0,0,0
+55,Other,Married,T2,N3,IIIC,Poorly differentiated,3,Regional,29,Negative,Negative,12,10,106,0,0,0
+60,White,Single ,T1,N1,IIA,Moderately differentiated,2,Regional,13,Positive,Positive,11,1,60,0,0,0
+47,White,Married,T1,N1,IIA,Poorly differentiated,3,Regional,8,Negative,Negative,28,2,80,0,0,0
+43,White,Married,T2,N3,IIIC,Poorly differentiated,3,Regional,35,Positive,Positive,18,14,65,0,0,0
+37,White,Single ,T1,N1,IIA,Well differentiated,1,Regional,17,Positive,Negative,6,1,102,0,0,0
+52,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,20,Positive,Positive,14,1,67,0,0,0
+48,Other,Married,T2,N2,IIIA,Moderately differentiated,2,Regional,30,Positive,Positive,11,9,106,0,0,0
+58,Black,Divorced,T1,N1,IIA,Well differentiated,1,Regional,8,Positive,Positive,18,1,104,0,0,0
+67,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,25,Positive,Positive,4,1,49,0,0,0
+52,White,Married,T1,N2,IIIA,Poorly differentiated,3,Regional,20,Negative,Negative,17,8,10,1,1,1
+63,Other,Widowed,T3,N1,IIIA,Poorly differentiated,3,Regional,60,Positive,Positive,7,3,41,0,0,1
+67,White,Widowed,T1,N1,IIA,Well differentiated,1,Regional,10,Positive,Positive,33,1,98,0,0,0
+57,White,Married,T2,N3,IIIC,Poorly differentiated,3,Regional,25,Positive,Negative,16,12,49,0,0,0
+68,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,18,Positive,Positive,19,2,85,0,0,0
+51,White,Married,T2,N2,IIIA,Moderately differentiated,2,Regional,33,Positive,Positive,18,5,68,0,0,0
+43,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,7,Positive,Positive,7,2,105,0,0,0
+69,White,Married,T3,N2,IIIA,Moderately differentiated,2,Regional,60,Positive,Positive,27,6,66,0,0,0
+42,White,Married,T2,N3,IIIC,Moderately differentiated,2,Regional,40,Positive,Positive,35,20,92,0,0,0
+53,White,Married,T2,N2,IIIA,Poorly differentiated,3,Regional,35,Positive,Positive,17,7,90,0,0,0
+63,White,Married,T2,N2,IIIA,Moderately differentiated,2,Regional,24,Positive,Positive,15,6,94,0,0,0
+42,White,Divorced,T1,N1,IIA,Moderately differentiated,2,Regional,18,Positive,Positive,10,1,101,0,0,0
+52,White,Married,T2,N1,IIB,Well differentiated,1,Regional,23,Positive,Positive,13,1,68,0,0,0
+54,White,Married,T2,N1,IIB,Poorly differentiated,3,Regional,40,Positive,Positive,8,1,97,0,0,0
+30,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,9,Positive,Positive,16,1,69,0,0,0
+57,White,Divorced,T2,N1,IIB,Well differentiated,1,Regional,30,Positive,Positive,18,3,66,0,0,0
+64,White,Married,T1,N1,IIA,Poorly differentiated,3,Regional,20,Positive,Positive,15,1,107,0,0,0
+60,Black,Single ,T2,N1,IIB,Poorly differentiated,3,Regional,30,Positive,Positive,10,2,60,0,0,0
+57,Black,Widowed,T2,N3,IIIC,Well differentiated,1,Regional,25,Positive,Positive,12,10,74,0,0,0
+43,White,Married,T3,N2,IIIA,Moderately differentiated,2,Regional,57,Positive,Positive,24,4,95,0,0,0
+53,White,Divorced,T1,N1,IIA,Poorly differentiated,3,Regional,17,Positive,Negative,12,3,94,0,0,0
+47,White,Single ,T1,N1,IIA,Poorly differentiated,3,Regional,20,Positive,Positive,1,1,59,1,1,0
+63,White,Married,T1,N2,IIIA,Moderately differentiated,2,Regional,10,Positive,Positive,10,9,99,0,0,0
+62,Black,Married,T1,N1,IIA,Moderately differentiated,2,Regional,17,Positive,Positive,18,1,56,0,0,0
+68,Other,Married,T1,N2,IIIA,Moderately differentiated,2,Regional,17,Positive,Positive,19,4,54,0,0,0
+49,White,Single ,T1,N1,IIA,Poorly differentiated,3,Regional,20,Positive,Positive,26,1,100,0,0,0
+53,White,Divorced,T1,N2,IIIA,Poorly differentiated,3,Regional,15,Positive,Positive,14,8,53,0,0,0
+60,White,Single ,T1,N3,IIIC,Poorly differentiated,3,Regional,20,Positive,Positive,26,19,71,0,0,0
+58,White,Separated,T2,N1,IIB,Moderately differentiated,2,Regional,22,Positive,Positive,13,2,86,0,0,0
+46,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,14,Positive,Positive,10,2,104,0,0,0
+54,White,Married,T2,N1,IIB,Well differentiated,1,Regional,32,Positive,Positive,16,3,56,0,0,0
+64,Other,Married,T1,N1,IIA,Poorly differentiated,3,Regional,20,Negative,Negative,19,1,78,0,0,0
+47,White,Divorced,T2,N2,IIIA,Moderately differentiated,2,Regional,35,Positive,Positive,19,4,45,0,0,1
+50,White,Married,T1,N1,IIA,Well differentiated,1,Regional,11,Positive,Positive,21,2,66,0,0,0
+52,White,Single ,T1,N1,IIA,Moderately differentiated,2,Regional,19,Positive,Positive,4,1,93,0,0,0
+55,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,15,Positive,Positive,9,1,3,0,0,0
+63,White,Married,T3,N1,IIIA,Moderately differentiated,2,Regional,66,Positive,Positive,20,3,76,0,0,0
+40,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,15,Positive,Positive,6,1,93,0,0,0
+51,White,Married,T1,N1,IIA,Well differentiated,1,Regional,18,Positive,Positive,16,1,82,0,0,0
+38,Black,Separated,T1,N1,IIA,Moderately differentiated,2,Regional,20,Positive,Positive,18,2,85,0,0,0
+52,White,Married,T2,N3,IIIC,Moderately differentiated,2,Regional,50,Positive,Negative,19,18,38,0,0,1
+64,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,19,Positive,Positive,23,1,81,0,0,0
+47,Other,Married,T2,N1,IIB,Poorly differentiated,3,Regional,34,Positive,Positive,17,2,95,0,0,0
+36,Other,Married,T1,N1,IIA,Moderately differentiated,2,Regional,15,Positive,Positive,16,1,53,0,0,0
+61,White,Married,T2,N2,IIIA,Moderately differentiated,2,Regional,50,Positive,Negative,11,4,52,1,1,0
+59,White,Divorced,T1,N1,IIA,Well differentiated,1,Regional,19,Positive,Positive,11,2,58,0,0,0
+67,White,Divorced,T1,N1,IIA,Moderately differentiated,2,Regional,12,Positive,Negative,18,2,63,0,0,0
+30,White,Divorced,T3,N2,IIIA,Poorly differentiated,3,Regional,105,Negative,Negative,21,6,38,1,1,1
+45,Other,Married,T1,N2,IIIA,Well differentiated,1,Regional,11,Positive,Positive,18,9,54,0,0,0
+69,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,20,Positive,Positive,11,2,83,0,0,0
+67,White,Married,T1,N3,IIIC,Poorly differentiated,3,Regional,14,Positive,Negative,26,22,48,1,1,0
+42,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,15,Positive,Positive,25,2,62,0,0,0
+56,White,Married,T1,N2,IIIA,Moderately differentiated,2,Regional,17,Positive,Positive,25,8,90,0,0,0
+57,White,Married,T1,N3,IIIC,Moderately differentiated,2,Distant,15,Positive,Positive,18,14,50,0,0,0
+56,White,Married,T1,N2,IIIA,Poorly differentiated,3,Regional,20,Positive,Negative,17,6,94,0,0,0
+55,White,Married,T2,N1,IIB,Poorly differentiated,3,Regional,31,Negative,Negative,22,1,52,0,0,0
+68,White,Married,T2,N1,IIB,Poorly differentiated,3,Regional,21,Positive,Positive,18,1,57,0,0,0
+49,Other,Married,T1,N1,IIA,Poorly differentiated,3,Regional,10,Positive,Positive,20,1,52,0,0,0
+48,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,27,Positive,Positive,1,1,100,0,0,0
+69,White,Widowed,T2,N1,IIB,Moderately differentiated,2,Regional,25,Positive,Positive,28,2,33,1,1,1
+34,White,Married,T3,N3,IIIC,Moderately differentiated,2,Distant,60,Positive,Positive,13,9,40,1,1,1
+67,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,15,Positive,Positive,5,1,69,0,0,0
+44,White,Married,T1,N1,IIA,Well differentiated,1,Regional,8,Positive,Positive,10,1,99,0,0,0
+50,White,Married,T2,N1,IIB,Poorly differentiated,3,Regional,38,Negative,Negative,15,3,67,0,0,0
+60,White,Married,T1,N2,IIIA,Well differentiated,1,Regional,17,Positive,Positive,20,5,77,0,0,0
+46,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,24,Positive,Positive,17,1,101,0,0,0
+44,White,Married,T1,N1,IIA,Well differentiated,1,Regional,17,Positive,Positive,16,15,94,0,0,0
+40,Other,Married,T2,N1,IIB,Poorly differentiated,3,Regional,30,Positive,Positive,12,1,63,0,0,0
+47,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,17,Positive,Negative,1,1,107,0,0,0
+53,White,Married,T1,N3,IIIC,Moderately differentiated,2,Regional,18,Positive,Negative,22,15,83,0,0,0
+69,White,Divorced,T1,N1,IIA,Moderately differentiated,2,Regional,12,Positive,Positive,9,1,106,0,0,0
+63,White,Widowed,T2,N1,IIB,Well differentiated,1,Regional,23,Positive,Positive,10,1,56,0,0,0
+52,White,Married,T2,N2,IIIA,Poorly differentiated,3,Regional,45,Positive,Positive,14,8,94,0,0,0
+50,Black,Married,T2,N1,IIB,Well differentiated,1,Regional,50,Positive,Positive,12,7,86,0,0,0
+48,White,Single ,T1,N1,IIA,Moderately differentiated,2,Regional,14,Positive,Positive,20,1,82,0,0,0
+46,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,16,Positive,Positive,15,1,73,0,0,0
+41,White,Married,T2,N1,IIB,Poorly differentiated,3,Regional,33,Positive,Positive,12,3,53,0,0,0
+60,Black,Married,T3,N1,IIIA,Poorly differentiated,3,Regional,120,Positive,Negative,7,1,86,0,0,0
+53,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,45,Positive,Positive,10,3,51,0,0,0
+61,White,Married,T3,N3,IIIC,Moderately differentiated,2,Regional,80,Positive,Positive,25,11,50,0,0,0
+61,White,Married,T2,N3,IIIC,Moderately differentiated,2,Regional,30,Positive,Positive,12,11,81,0,0,0
+59,White,Married,T2,N2,IIIA,Well differentiated,1,Regional,32,Negative,Negative,9,4,87,1,1,0
+41,White,Married,T1,N1,IIA,Poorly differentiated,3,Regional,18,Positive,Positive,9,2,75,0,0,0
+59,White,Married,T3,N3,IIIC,Poorly differentiated,3,Regional,52,Positive,Positive,16,16,31,1,1,1
+51,White,Married,T1,N3,IIIC,Well differentiated,1,Regional,11,Positive,Positive,35,34,39,1,1,1
+51,White,Divorced,T2,N2,IIIA,Moderately differentiated,2,Regional,35,Positive,Positive,13,5,52,1,1,0
+69,White,Widowed,T1,N1,IIA,Well differentiated,1,Regional,13,Positive,Positive,12,1,84,0,0,0
+32,White,Married,T1,N1,IIA,Poorly differentiated,3,Regional,17,Positive,Positive,7,1,81,0,0,0
+43,White,Single ,T1,N1,IIA,Moderately differentiated,2,Regional,17,Positive,Positive,19,3,98,0,0,0
+65,White,Single ,T2,N1,IIB,Poorly differentiated,3,Regional,33,Positive,Positive,16,1,80,0,0,0
+50,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,20,Positive,Positive,20,1,95,0,0,0
+63,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,15,Positive,Positive,10,1,55,0,0,0
+49,Black,Divorced,T1,N2,IIIA,Moderately differentiated,2,Regional,20,Positive,Positive,13,5,65,0,0,0
+48,White,Divorced,T2,N1,IIB,Moderately differentiated,2,Regional,50,Positive,Positive,6,1,53,0,0,0
+46,White,Married,T3,N2,IIIA,Well differentiated,1,Regional,65,Positive,Positive,17,4,67,0,0,0
+45,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,35,Positive,Positive,6,1,83,0,0,0
+48,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,19,Positive,Positive,15,2,88,0,0,0
+60,White,Single ,T2,N1,IIB,Moderately differentiated,2,Regional,30,Positive,Positive,1,1,87,0,0,0
+57,White,Married,T3,N1,IIIA,Well differentiated,1,Regional,80,Positive,Positive,15,3,89,0,0,0
+50,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,15,Positive,Positive,5,1,96,0,0,0
+55,White,Married,T1,N1,IIA,Poorly differentiated,3,Regional,16,Positive,Positive,16,2,80,0,0,0
+53,White,Married,T3,N3,IIIC,Moderately differentiated,2,Regional,100,Positive,Positive,11,10,15,0,0,1
+57,White,Divorced,T1,N1,IIA,Moderately differentiated,2,Regional,15,Positive,Positive,20,1,97,0,0,0
+69,White,Divorced,T1,N1,IIA,Moderately differentiated,2,Regional,19,Positive,Positive,27,2,51,0,0,0
+55,White,Divorced,T3,N1,IIIA,Poorly differentiated,3,Regional,50,Positive,Positive,42,1,66,0,0,0
+45,White,Married,T2,N1,IIB,Poorly differentiated,3,Regional,28,Negative,Negative,18,3,40,1,1,1
+64,White,Single ,T1,N1,IIA,Moderately differentiated,2,Regional,10,Positive,Positive,8,1,49,0,0,0
+59,White,Divorced,T3,N1,IIIA,Moderately differentiated,2,Regional,52,Positive,Positive,13,3,100,0,0,0
+64,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,40,Negative,Negative,4,3,58,0,0,0
+57,White,Married,T2,N2,IIIA,Poorly differentiated,3,Regional,23,Negative,Positive,21,4,56,0,0,0
+47,White,Married,T2,N2,IIIA,Moderately differentiated,2,Regional,26,Positive,Positive,13,5,64,0,0,0
+62,White,Divorced,T3,N2,IIIA,Moderately differentiated,2,Regional,101,Positive,Negative,19,6,101,0,0,0
+35,White,Married,T1,N2,IIIA,Well differentiated,1,Regional,19,Positive,Positive,9,4,78,0,0,0
+47,White,Married,T4,N3,IIIC,Moderately differentiated,2,Distant,65,Positive,Positive,14,14,97,0,0,0
+51,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,17,Negative,Negative,9,2,13,1,1,1
+43,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,28,Positive,Positive,2,1,100,0,0,0
+61,White,Single ,T2,N1,IIB,Poorly differentiated,3,Regional,49,Positive,Positive,18,5,57,0,0,0
+65,White,Married,T1,N1,IIA,Well differentiated,1,Regional,3,Positive,Positive,9,1,95,0,0,0
+53,White,Divorced,T1,N1,IIA,Poorly differentiated,3,Regional,15,Positive,Positive,7,1,54,0,0,0
+47,White,Married,T1,N1,IIA,Poorly differentiated,3,Regional,17,Positive,Positive,9,2,66,0,0,0
+46,White,Married,T3,N2,IIIA,Well differentiated,1,Regional,101,Positive,Positive,9,9,56,0,0,0
+50,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,25,Positive,Positive,13,1,89,0,0,0
+50,White,Married,T1,N2,IIIA,Moderately differentiated,2,Regional,18,Positive,Positive,18,8,56,0,0,0
+40,White,Single ,T3,N1,IIIA,Undifferentiated, anaplastic; Grade IV,Regional,52,Positive,Positive,11,9,88,0,0,0
+50,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,18,Positive,Positive,12,1,53,0,0,0
+53,Black,Single ,T1,N1,IIA,Moderately differentiated,2,Regional,15,Positive,Positive,6,1,65,0,0,0
+43,White,Married,T1,N2,IIIA,Moderately differentiated,2,Regional,15,Positive,Positive,18,6,49,0,0,0
+46,White,Married,T3,N1,IIIA,Moderately differentiated,2,Regional,75,Positive,Positive,11,2,52,0,0,0
+60,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,30,Positive,Positive,23,1,79,0,0,0
+48,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,15,Positive,Positive,18,2,70,0,0,0
+54,White,Separated,T1,N3,IIIC,Poorly differentiated,3,Regional,19,Positive,Negative,16,16,100,0,0,0
+57,White,Single ,T1,N1,IIA,Well differentiated,1,Regional,18,Positive,Negative,15,1,68,0,0,0
+44,Black,Married,T2,N1,IIB,Poorly differentiated,3,Regional,35,Negative,Negative,23,1,18,1,1,1
+67,White,Single ,T2,N1,IIB,Poorly differentiated,3,Regional,38,Negative,Negative,2,1,11,1,1,1
+39,White,Married,T2,N1,IIB,Poorly differentiated,3,Regional,45,Negative,Negative,2,1,74,1,1,0
+69,White,Single ,T4,N3,IIIC,Moderately differentiated,2,Regional,80,Positive,Positive,24,23,93,1,1,0
+62,White,Divorced,T1,N2,IIIA,Moderately differentiated,2,Regional,13,Positive,Positive,13,4,92,0,0,0
+45,Other,Married,T2,N2,IIIA,Moderately differentiated,2,Regional,35,Positive,Positive,9,7,102,0,0,0
+50,White,Divorced,T1,N2,IIIA,Poorly differentiated,3,Regional,18,Positive,Positive,13,5,49,0,0,0
+55,Black,Single ,T2,N1,IIB,Moderately differentiated,2,Regional,27,Positive,Negative,18,1,52,0,0,0
+48,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,12,Positive,Positive,13,1,48,0,0,0
+42,Other,Divorced,T2,N1,IIB,Poorly differentiated,3,Regional,40,Positive,Positive,24,2,56,0,0,0
+54,White,Single ,T2,N1,IIB,Poorly differentiated,3,Regional,25,Negative,Negative,22,1,93,0,0,0
+57,White,Married,T2,N3,IIIC,Well differentiated,1,Regional,21,Positive,Positive,21,14,55,0,0,0
+60,Black,Married,T2,N2,IIIA,Poorly differentiated,3,Regional,35,Positive,Positive,11,4,82,1,1,0
+59,White,Married,T1,N2,IIIA,Moderately differentiated,2,Regional,15,Positive,Positive,16,4,81,0,0,0
+51,White,Divorced,T2,N1,IIB,Moderately differentiated,2,Regional,28,Positive,Positive,4,1,72,0,0,0
+59,White,Married,T2,N1,IIB,Poorly differentiated,3,Regional,30,Negative,Negative,9,1,54,0,0,0
+54,White,Married,T1,N1,IIA,Poorly differentiated,3,Regional,10,Positive,Positive,23,1,53,0,0,0
+46,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,13,Positive,Positive,25,3,77,0,0,0
+52,White,Married,T2,N2,IIIA,Moderately differentiated,2,Regional,26,Positive,Positive,20,7,35,1,1,1
+57,White,Married,T2,N2,IIIA,Moderately differentiated,2,Regional,22,Positive,Positive,16,5,57,0,0,0
+48,White,Married,T1,N3,IIIC,Moderately differentiated,2,Regional,15,Positive,Positive,10,10,43,1,1,1
+64,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,12,Positive,Positive,13,2,36,1,1,1
+67,White,Divorced,T1,N1,IIA,Moderately differentiated,2,Regional,19,Positive,Positive,16,1,62,0,0,0
+48,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,20,Positive,Positive,23,2,90,0,0,0
+68,White,Married,T2,N1,IIB,Poorly differentiated,3,Regional,21,Positive,Positive,19,1,67,0,0,0
+46,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,19,Positive,Positive,8,2,74,0,0,0
+64,White,Widowed,T1,N1,IIA,Well differentiated,1,Regional,15,Positive,Negative,2,1,68,0,0,0
+61,White,Married,T1,N1,IIA,Well differentiated,1,Regional,20,Positive,Positive,16,3,71,0,0,0
+45,Other,Married,T2,N1,IIB,Moderately differentiated,2,Regional,32,Positive,Positive,21,2,64,0,0,0
+53,White,Married,T2,N2,IIIA,Moderately differentiated,2,Regional,27,Positive,Positive,14,4,81,0,0,0
+54,White,Single ,T2,N1,IIB,Moderately differentiated,2,Regional,25,Negative,Negative,12,1,87,0,0,0
+55,White,Married,T3,N1,IIIA,Moderately differentiated,2,Regional,70,Positive,Positive,14,12,83,0,0,0
+51,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,20,Positive,Positive,35,2,92,0,0,0
+56,White,Single ,T1,N1,IIA,Well differentiated,1,Regional,20,Positive,Positive,10,2,82,0,0,0
+51,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,50,Positive,Positive,9,3,63,0,0,0
+38,White,Married,T2,N3,IIIC,Moderately differentiated,2,Regional,50,Positive,Positive,36,33,28,1,1,1
+41,White,Divorced,T1,N2,IIIA,Moderately differentiated,2,Regional,13,Positive,Positive,16,6,104,0,0,0
+56,White,Married,T3,N1,IIIA,Well differentiated,1,Regional,90,Positive,Positive,13,1,79,0,0,0
+57,White,Widowed,T1,N1,IIA,Moderately differentiated,2,Regional,20,Positive,Negative,26,2,85,0,0,0
+43,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,20,Positive,Positive,9,1,56,0,0,0
+64,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,8,Positive,Positive,9,2,72,0,0,0
+59,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,25,Positive,Positive,13,3,82,0,0,0
+48,White,Married,T3,N1,IIIA,Moderately differentiated,2,Regional,60,Positive,Positive,24,2,65,0,0,0
+65,White,Single ,T2,N1,IIB,Moderately differentiated,2,Regional,30,Positive,Positive,14,1,62,0,0,0
+59,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,14,Positive,Positive,27,2,92,0,0,0
+40,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,13,Positive,Positive,21,1,70,0,0,0
+60,White,Married,T3,N1,IIIA,Moderately differentiated,2,Regional,75,Positive,Positive,17,3,54,0,0,0
+66,White,Married,T2,N1,IIB,Poorly differentiated,3,Regional,22,Positive,Negative,10,2,45,1,1,1
+48,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,18,Positive,Positive,11,1,48,0,0,0
+51,Other,Married,T2,N1,IIB,Poorly differentiated,3,Regional,25,Positive,Negative,14,2,50,0,0,0
+50,White,Married,T1,N3,IIIC,Moderately differentiated,2,Regional,18,Positive,Negative,18,11,95,0,0,0
+51,White,Single ,T1,N1,IIA,Moderately differentiated,2,Regional,17,Positive,Negative,14,1,84,0,0,0
+49,White,Married,T1,N2,IIIA,Moderately differentiated,2,Regional,18,Positive,Positive,6,5,53,1,1,0
+55,White,Married,T1,N3,IIIC,Poorly differentiated,3,Regional,14,Negative,Negative,15,15,28,1,1,1
+48,White,Married,T1,N2,IIIA,Poorly differentiated,3,Regional,15,Positive,Positive,23,7,38,0,0,1
+58,White,Single ,T4,N2,IIIB,Poorly differentiated,3,Distant,76,Negative,Negative,4,1,31,1,1,1
+56,White,Single ,T2,N1,IIB,Moderately differentiated,2,Regional,21,Positive,Positive,24,1,55,0,0,0
+42,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,19,Positive,Positive,20,2,100,0,0,0
+38,Other,Single ,T3,N1,IIIA,Moderately differentiated,2,Regional,80,Positive,Positive,1,1,95,0,0,0
+58,White,Divorced,T1,N1,IIA,Moderately differentiated,2,Regional,17,Positive,Positive,20,2,72,0,0,0
+65,White,Widowed,T2,N2,IIIA,Moderately differentiated,2,Regional,30,Positive,Negative,21,6,74,0,0,0
+40,Black,Single ,T2,N1,IIB,Poorly differentiated,3,Regional,28,Negative,Negative,20,1,55,0,0,0
+68,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,20,Positive,Positive,2,1,91,0,0,0
+60,White,Married,T2,N1,IIB,Well differentiated,1,Regional,25,Positive,Positive,17,2,50,0,0,0
+49,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,18,Positive,Positive,22,1,13,0,0,0
+44,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,20,Positive,Positive,1,1,83,0,0,0
+62,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,25,Positive,Positive,13,2,105,0,0,0
+68,White,Married,T2,N3,IIIC,Well differentiated,1,Regional,35,Positive,Positive,28,27,40,1,1,1
+41,White,Married,T2,N1,IIB,Poorly differentiated,3,Regional,33,Positive,Positive,6,1,97,0,0,0
+33,White,Married,T2,N2,IIIA,Moderately differentiated,2,Regional,25,Positive,Positive,10,4,59,0,0,0
+51,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,18,Positive,Positive,18,1,101,1,1,0
+38,Black,Single ,T2,N1,IIB,Poorly differentiated,3,Regional,47,Positive,Negative,13,3,43,1,1,1
+54,White,Divorced,T1,N1,IIA,Moderately differentiated,2,Regional,20,Positive,Positive,3,1,50,0,0,0
+47,White,Married,T3,N1,IIIA,Moderately differentiated,2,Regional,70,Positive,Positive,32,1,102,0,0,0
+41,Other,Single ,T1,N1,IIA,Moderately differentiated,2,Regional,15,Positive,Positive,14,1,59,0,0,0
+66,White,Married,T2,N1,IIB,Well differentiated,1,Regional,21,Positive,Positive,14,1,57,0,0,0
+50,White,Married,T2,N2,IIIA,Moderately differentiated,2,Regional,23,Positive,Positive,10,8,67,0,0,0
+54,White,Married,T1,N2,IIIA,Moderately differentiated,2,Regional,10,Positive,Positive,16,4,63,0,0,0
+42,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,24,Positive,Positive,12,1,52,0,0,0
+60,White,Divorced,T3,N2,IIIA,Moderately differentiated,2,Regional,140,Positive,Positive,21,5,57,0,0,0
+59,Other,Married,T2,N3,IIIC,Moderately differentiated,2,Regional,27,Positive,Positive,15,15,96,0,0,0
+49,White,Divorced,T2,N1,IIB,Moderately differentiated,2,Regional,30,Positive,Positive,14,2,94,0,0,0
+42,White,Married,T1,N1,IIA,Well differentiated,1,Regional,17,Positive,Negative,12,1,96,0,0,0
+56,White,Married,T1,N1,IIA,Well differentiated,1,Regional,16,Positive,Positive,15,1,77,0,0,0
+48,Black,Single ,T2,N1,IIB,Moderately differentiated,2,Regional,25,Positive,Positive,19,1,88,0,0,0
+48,Other,Married,T1,N2,IIIA,Poorly differentiated,3,Regional,15,Positive,Negative,15,6,55,0,0,0
+61,Other,Divorced,T4,N1,IIIB,Moderately differentiated,2,Regional,18,Positive,Positive,12,1,99,0,0,0
+60,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,17,Positive,Positive,13,1,81,0,0,0
+68,Other,Married,T2,N1,IIB,Poorly differentiated,3,Regional,40,Positive,Positive,7,7,54,0,0,0
+47,Other,Married,T1,N1,IIA,Moderately differentiated,2,Regional,14,Positive,Positive,21,1,102,0,0,0
+54,White,Married,T2,N2,IIIA,Poorly differentiated,3,Regional,31,Negative,Negative,16,9,23,1,1,1
+64,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,17,Positive,Positive,9,1,96,0,0,0
+46,Black,Married,T2,N3,IIIC,Poorly differentiated,3,Regional,45,Negative,Negative,11,10,80,0,0,0
+65,White,Single ,T2,N2,IIIA,Well differentiated,1,Regional,33,Positive,Positive,12,4,107,0,0,0
+40,White,Separated,T3,N2,IIIA,Poorly differentiated,3,Regional,90,Positive,Positive,11,6,25,1,1,1
+61,White,Divorced,T3,N3,IIIC,Poorly differentiated,3,Regional,60,Positive,Positive,16,13,69,0,0,0
+48,White,Married,T1,N2,IIIA,Moderately differentiated,2,Regional,10,Positive,Positive,8,4,85,0,0,0
+66,Black,Married,T1,N1,IIA,Moderately differentiated,2,Regional,2,Negative,Negative,2,1,96,0,0,0
+49,White,Single ,T1,N2,IIIA,Well differentiated,1,Regional,17,Positive,Positive,8,5,52,1,1,0
+52,White,Single ,T2,N1,IIB,Poorly differentiated,3,Regional,50,Positive,Negative,13,3,18,0,0,1
+51,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,18,Positive,Positive,12,1,48,1,1,0
+53,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,7,Positive,Positive,3,1,53,0,0,0
+38,White,Married,T1,N1,IIA,Poorly differentiated,3,Regional,2,Negative,Negative,24,2,62,0,0,0
+47,White,Married,T2,N2,IIIA,Poorly differentiated,3,Regional,30,Negative,Positive,11,4,102,0,0,0
+65,Other,Married,T2,N1,IIB,Moderately differentiated,2,Regional,23,Positive,Positive,31,2,74,0,0,0
+64,White,Married,T2,N1,IIB,Well differentiated,1,Regional,25,Positive,Positive,6,1,78,0,0,0
+46,White,Single ,T2,N1,IIB,Moderately differentiated,2,Regional,38,Positive,Positive,6,2,87,0,0,0
+40,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,24,Positive,Positive,21,2,44,0,0,0
+54,White,Married,T1,N1,IIA,Well differentiated,1,Regional,11,Positive,Positive,1,1,78,0,0,0
+64,White,Divorced,T2,N2,IIIA,Moderately differentiated,2,Regional,25,Positive,Positive,9,4,4,1,1,1
+62,White,Married,T1,N1,IIA,Poorly differentiated,3,Regional,10,Positive,Positive,14,1,79,0,0,0
+68,White,Married,T3,N1,IIIA,Moderately differentiated,2,Regional,56,Positive,Positive,17,1,33,1,1,1
+45,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,11,Positive,Positive,18,3,76,0,0,0
+58,White,Married,T3,N1,IIIA,Moderately differentiated,2,Regional,110,Positive,Positive,38,2,68,0,0,0
+38,White,Married,T2,N1,IIB,Poorly differentiated,3,Regional,27,Positive,Positive,18,2,55,0,0,0
+65,White,Married,T1,N1,IIA,Poorly differentiated,3,Regional,2,Positive,Negative,10,1,32,1,1,1
+46,White,Divorced,T1,N1,IIA,Moderately differentiated,2,Regional,16,Positive,Positive,13,1,103,0,0,0
+63,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,40,Positive,Positive,15,1,97,0,0,0
+66,White,Single ,T2,N2,IIIA,Moderately differentiated,2,Regional,25,Positive,Positive,11,4,79,0,0,0
+58,White,Divorced,T3,N1,IIIA,Moderately differentiated,2,Regional,55,Positive,Negative,8,1,40,0,0,1
+40,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,35,Positive,Positive,10,1,66,0,0,0
+69,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,12,Positive,Negative,9,1,4,1,1,1
+50,Black,Single ,T2,N1,IIB,Moderately differentiated,2,Regional,35,Positive,Positive,21,2,12,1,1,0
+47,Black,Single ,T2,N3,IIIC,Moderately differentiated,2,Regional,50,Positive,Positive,16,12,64,0,0,0
+41,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,15,Positive,Positive,8,2,42,0,0,0
+53,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,30,Negative,Negative,14,2,69,0,0,0
+50,White,Married,T3,N1,IIIA,Well differentiated,1,Regional,70,Positive,Positive,30,3,84,0,0,0
+63,White,Married,T2,N1,IIB,Poorly differentiated,3,Regional,34,Positive,Positive,25,1,59,1,1,0
+56,Other,Divorced,T2,N1,IIB,Moderately differentiated,2,Regional,30,Positive,Negative,17,4,79,0,0,0
+51,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,12,Positive,Positive,5,2,74,0,0,0
+66,White,Widowed,T2,N1,IIB,Moderately differentiated,2,Regional,30,Positive,Positive,6,3,104,0,0,0
+68,White,Married,T2,N2,IIIA,Moderately differentiated,2,Regional,35,Positive,Positive,13,6,92,0,0,0
+65,Other,Married,T1,N2,IIIA,Moderately differentiated,2,Regional,15,Positive,Negative,11,6,100,0,0,0
+49,White,Divorced,T2,N1,IIB,Poorly differentiated,3,Regional,40,Positive,Positive,20,2,76,0,0,0
+62,Black,Single ,T1,N1,IIA,Well differentiated,1,Regional,15,Positive,Positive,20,2,83,0,0,0
+60,White,Divorced,T2,N2,IIIA,Moderately differentiated,2,Regional,30,Negative,Negative,19,7,90,0,0,0
+45,Other,Married,T2,N3,IIIC,Poorly differentiated,3,Regional,25,Positive,Positive,21,16,40,1,1,1
+62,White,Married,T2,N1,IIB,Poorly differentiated,3,Regional,45,Positive,Negative,7,1,107,0,0,0
+61,White,Divorced,T2,N1,IIB,Poorly differentiated,3,Regional,27,Positive,Negative,7,1,92,0,0,0
+42,White,Divorced,T2,N1,IIB,Poorly differentiated,3,Regional,25,Positive,Negative,6,3,14,0,0,1
+62,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,9,Positive,Positive,4,1,48,0,0,0
+36,Black,Single ,T2,N3,IIIC,Moderately differentiated,2,Regional,30,Positive,Positive,19,18,98,0,0,0
+56,White,Married,T3,N1,IIIA,Moderately differentiated,2,Regional,51,Positive,Positive,24,3,98,0,0,0
+51,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,20,Positive,Positive,13,1,66,0,0,0
+43,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,50,Positive,Positive,19,3,105,0,0,0
+53,White,Married,T3,N2,IIIA,Moderately differentiated,2,Regional,80,Positive,Positive,17,5,103,0,0,0
+59,White,Married,T1,N1,IIA,Poorly differentiated,3,Regional,17,Positive,Positive,4,1,68,0,0,0
+54,Black,Widowed,T1,N3,IIIC,Moderately differentiated,2,Regional,15,Positive,Positive,12,11,105,0,0,0
+41,White,Divorced,T1,N1,IIA,Poorly differentiated,3,Regional,16,Positive,Positive,11,2,107,0,0,0
+56,White,Married,T3,N3,IIIC,Poorly differentiated,3,Regional,60,Positive,Negative,13,13,101,0,0,0
+62,White,Divorced,T2,N1,IIB,Well differentiated,1,Regional,37,Negative,Positive,11,1,86,0,0,0
+66,White,Divorced,T2,N1,IIB,Moderately differentiated,2,Regional,26,Positive,Positive,21,2,100,0,0,0
+43,Other,Married,T2,N1,IIB,Moderately differentiated,2,Regional,50,Positive,Positive,9,1,75,0,0,0
+48,White,Married,T1,N3,IIIC,Poorly differentiated,3,Regional,20,Negative,Negative,54,46,50,1,1,0
+53,White,Single ,T2,N1,IIB,Moderately differentiated,2,Regional,50,Positive,Positive,13,3,96,0,0,0
+55,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,20,Positive,Positive,3,1,87,0,0,0
+63,White,Married,T2,N1,IIB,Poorly differentiated,3,Regional,40,Positive,Positive,14,1,94,0,0,0
+61,Black,Widowed,T2,N1,IIB,Poorly differentiated,3,Regional,30,Positive,Positive,15,5,9,0,0,1
+43,Black,Single ,T1,N2,IIIA,Poorly differentiated,3,Regional,20,Negative,Positive,5,5,65,0,0,0
+62,Black,Divorced,T2,N2,IIIA,Poorly differentiated,3,Regional,40,Positive,Positive,12,7,46,1,1,1
+67,White,Widowed,T1,N1,IIA,Moderately differentiated,2,Regional,20,Positive,Positive,10,1,65,0,0,0
+66,White,Widowed,T1,N2,IIIA,Moderately differentiated,2,Regional,11,Positive,Positive,18,4,102,0,0,0
+49,White,Single ,T1,N1,IIA,Moderately differentiated,2,Regional,15,Positive,Positive,2,1,48,0,0,0
+61,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,27,Positive,Positive,1,1,87,0,0,0
+60,White,Divorced,T2,N2,IIIA,Poorly differentiated,3,Regional,27,Positive,Positive,10,4,58,0,0,0
+54,White,Married,T3,N3,IIIC,Poorly differentiated,3,Distant,83,Positive,Positive,24,21,90,0,0,0
+63,Other,Married,T1,N1,IIA,Poorly differentiated,3,Regional,16,Positive,Positive,3,1,6,1,1,1
+39,White,Married,T2,N1,IIB,Well differentiated,1,Regional,25,Positive,Positive,2,2,55,0,0,0
+49,Black,Single ,T1,N1,IIA,Moderately differentiated,2,Regional,19,Positive,Positive,22,1,50,0,0,0
+55,White,Married,T2,N2,IIIA,Poorly differentiated,3,Regional,45,Positive,Positive,22,4,53,0,0,0
+41,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,23,Positive,Negative,21,3,83,0,0,0
+46,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,28,Positive,Positive,17,2,58,0,0,0
+46,White,Single ,T2,N1,IIB,Moderately differentiated,2,Regional,40,Positive,Positive,13,1,101,0,0,0
+49,White,Married,T2,N3,IIIC,Moderately differentiated,2,Regional,32,Positive,Positive,20,11,3,0,0,1
+69,White,Married,T1,N1,IIA,Well differentiated,1,Regional,16,Positive,Positive,2,1,78,0,0,0
+59,White,Married,T1,N1,IIA,Well differentiated,1,Regional,15,Positive,Positive,22,2,98,0,0,0
+59,White,Widowed,T1,N2,IIIA,Moderately differentiated,2,Regional,18,Positive,Positive,14,6,48,0,0,0
+55,White,Married,T1,N3,IIIC,Well differentiated,1,Regional,14,Positive,Positive,17,10,56,1,1,0
+46,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,28,Negative,Negative,2,1,19,1,1,1
+39,White,Married,T1,N2,IIIA,Moderately differentiated,2,Regional,15,Positive,Positive,16,5,56,0,0,0
+65,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,10,Positive,Positive,18,1,90,0,0,0
+39,White,Married,T2,N1,IIB,Poorly differentiated,3,Regional,35,Positive,Positive,8,3,54,0,0,0
+60,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,25,Positive,Positive,2,1,58,0,0,0
+58,White,Married,T2,N1,IIB,Poorly differentiated,3,Regional,30,Positive,Negative,18,1,24,1,1,1
+49,White,Married,T1,N1,IIA,Well differentiated,1,Regional,10,Positive,Positive,15,1,46,0,0,0
+42,White,Single ,T1,N1,IIA,Well differentiated,1,Regional,10,Positive,Positive,4,1,69,0,0,0
+60,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,15,Positive,Positive,17,1,72,0,0,0
+51,White,Single ,T2,N1,IIB,Moderately differentiated,2,Regional,25,Positive,Positive,9,1,84,0,0,0
+68,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,19,Positive,Positive,31,1,58,1,1,0
+57,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,12,Positive,Positive,13,2,54,0,0,0
+45,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,37,Positive,Positive,13,4,60,0,0,0
+55,White,Married,T1,N1,IIA,Poorly differentiated,3,Regional,18,Positive,Negative,15,1,92,0,0,0
+67,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,30,Positive,Positive,17,1,82,0,0,0
+49,White,Divorced,T2,N1,IIB,Poorly differentiated,3,Regional,22,Positive,Positive,9,2,50,0,0,0
+67,White,Married,T3,N3,IIIC,Moderately differentiated,2,Regional,100,Positive,Negative,17,17,39,1,1,1
+66,White,Married,T2,N1,IIB,Well differentiated,1,Regional,40,Positive,Positive,15,2,55,0,0,0
+58,White,Divorced,T1,N1,IIA,Well differentiated,1,Regional,7,Positive,Positive,13,1,86,0,0,0
+67,White,Widowed,T1,N1,IIA,Poorly differentiated,3,Regional,20,Positive,Positive,22,1,71,0,0,0
+66,White,Married,T1,N1,IIA,Well differentiated,1,Regional,14,Positive,Positive,13,1,82,0,0,0
+51,White,Single ,T1,N1,IIA,Moderately differentiated,2,Regional,20,Positive,Positive,18,2,89,0,0,0
+63,White,Married,T1,N2,IIIA,Moderately differentiated,2,Regional,15,Positive,Positive,9,4,60,0,0,0
+69,White,Married,T2,N3,IIIC,Moderately differentiated,2,Regional,40,Positive,Negative,47,23,41,1,1,1
+65,White,Married,T2,N2,IIIA,Moderately differentiated,2,Regional,35,Positive,Negative,16,4,50,1,1,0
+52,White,Married,T1,N1,IIA,Poorly differentiated,3,Regional,7,Positive,Negative,10,2,90,0,0,0
+59,White,Married,T1,N2,IIIA,Moderately differentiated,2,Regional,16,Negative,Negative,17,7,64,0,0,0
+63,Other,Married,T2,N2,IIIA,Poorly differentiated,3,Regional,31,Positive,Positive,16,5,91,0,0,0
+56,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,20,Positive,Positive,18,2,52,0,0,0
+56,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,25,Positive,Positive,13,2,65,0,0,0
+59,White,Divorced,T1,N2,IIIA,Moderately differentiated,2,Regional,4,Positive,Positive,12,5,90,0,0,0
+41,White,Married,T2,N1,IIB,Poorly differentiated,3,Regional,28,Positive,Positive,8,1,103,0,0,0
+48,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,7,Positive,Positive,2,1,64,0,0,0
+53,White,Single ,T2,N1,IIB,Moderately differentiated,2,Regional,22,Positive,Positive,2,1,81,0,0,0
+55,White,Married,T2,N1,IIB,Poorly differentiated,3,Regional,45,Positive,Positive,8,1,87,0,0,0
+55,White,Single ,T1,N1,IIA,Poorly differentiated,3,Regional,18,Positive,Positive,6,1,48,0,0,0
+63,White,Married,T2,N1,IIB,Poorly differentiated,3,Regional,22,Positive,Positive,2,1,91,0,0,0
+62,White,Divorced,T2,N1,IIB,Moderately differentiated,2,Regional,30,Positive,Positive,14,3,95,0,0,0
+46,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,25,Negative,Negative,2,1,105,0,0,0
+48,White,Married,T1,N2,IIIA,Moderately differentiated,2,Regional,13,Positive,Positive,9,7,56,1,1,0
+44,White,Divorced,T2,N1,IIB,Poorly differentiated,3,Regional,32,Positive,Positive,4,3,95,1,1,0
+47,Other,Married,T2,N1,IIB,Moderately differentiated,2,Regional,29,Positive,Positive,23,2,49,0,0,0
+57,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,30,Positive,Positive,17,3,83,0,0,0
+49,White,Married,T1,N1,IIA,Well differentiated,1,Regional,14,Positive,Positive,7,1,101,0,0,0
+66,White,Married,T1,N1,IIA,Well differentiated,1,Regional,8,Positive,Positive,1,1,103,0,0,0
+57,Other,Married,T1,N2,IIIA,Poorly differentiated,3,Regional,13,Positive,Positive,7,5,106,0,0,0
+47,White,Divorced,T2,N1,IIB,Moderately differentiated,2,Regional,42,Positive,Positive,13,3,67,1,1,0
+59,White,Married,T3,N1,IIIA,Moderately differentiated,2,Regional,75,Positive,Positive,20,2,75,0,0,0
+67,White,Widowed,T2,N1,IIB,Well differentiated,1,Regional,27,Positive,Positive,1,1,89,0,0,0
+52,White,Single ,T1,N2,IIIA,Moderately differentiated,2,Regional,18,Positive,Positive,8,4,64,0,0,0
+69,White,Divorced,T4,N2,IIIB,Well differentiated,1,Distant,100,Positive,Positive,19,6,69,0,0,0
+65,White,Widowed,T2,N2,IIIA,Moderately differentiated,2,Regional,21,Positive,Positive,18,6,72,1,1,0
+31,Other,Single ,T1,N1,IIA,Moderately differentiated,2,Regional,19,Positive,Positive,20,3,77,0,0,0
+62,White,Divorced,T3,N3,IIIC,Poorly differentiated,3,Regional,80,Positive,Positive,18,15,69,0,0,0
+44,White,Married,T1,N1,IIA,Well differentiated,1,Regional,4,Positive,Positive,6,1,52,0,0,0
+60,White,Married,T3,N1,IIIA,Moderately differentiated,2,Regional,70,Positive,Positive,26,8,48,0,0,0
+63,White,Widowed,T1,N2,IIIA,Moderately differentiated,2,Regional,19,Positive,Positive,20,4,50,0,0,0
+49,White,Single ,T2,N2,IIIA,Moderately differentiated,2,Regional,23,Positive,Positive,21,5,107,0,0,0
+49,White,Single ,T1,N1,IIA,Moderately differentiated,2,Regional,18,Positive,Positive,23,2,60,0,0,0
+57,White,Married,T3,N1,IIIA,Moderately differentiated,2,Regional,57,Positive,Positive,14,3,88,0,0,0
+52,Black,Single ,T3,N3,IIIC,Undifferentiated, anaplastic; Grade IV,Regional,100,Positive,Positive,23,17,16,1,1,1
+47,White,Single ,T2,N1,IIB,Moderately differentiated,2,Regional,45,Positive,Positive,28,1,77,0,0,0
+53,White,Divorced,T1,N1,IIA,Poorly differentiated,3,Regional,18,Positive,Positive,17,2,80,0,0,0
+55,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,16,Positive,Positive,17,1,89,0,0,0
+49,White,Divorced,T3,N1,IIIA,Poorly differentiated,3,Regional,65,Positive,Positive,22,1,76,0,0,0
+58,White,Married,T2,N3,IIIC,Poorly differentiated,3,Regional,43,Negative,Negative,28,22,28,1,1,1
+46,White,Married,T1,N1,IIA,Poorly differentiated,3,Regional,15,Positive,Positive,5,1,106,0,0,0
+69,White,Widowed,T1,N1,IIA,Moderately differentiated,2,Regional,5,Positive,Positive,8,3,82,0,0,0
+63,White,Married,T2,N2,IIIA,Moderately differentiated,2,Regional,32,Positive,Positive,13,7,66,0,0,0
+42,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,25,Positive,Positive,4,1,83,0,0,0
+51,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,5,Positive,Negative,1,1,97,0,0,0
+50,White,Married,T1,N1,IIA,Poorly differentiated,3,Regional,20,Positive,Negative,16,1,45,1,1,1
+62,White,Married,T3,N1,IIIA,Poorly differentiated,3,Regional,59,Positive,Positive,7,2,75,0,0,0
+56,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,50,Positive,Positive,19,1,66,0,0,0
+49,White,Divorced,T1,N1,IIA,Moderately differentiated,2,Regional,15,Positive,Positive,20,3,71,0,0,0
+61,White,Married,T2,N1,IIB,Poorly differentiated,3,Regional,29,Negative,Negative,1,1,52,0,0,0
+37,White,Married,T2,N1,IIB,Poorly differentiated,3,Regional,25,Negative,Negative,8,1,88,0,0,0
+33,White,Married,T2,N1,IIB,Poorly differentiated,3,Regional,28,Positive,Positive,17,2,75,1,1,0
+45,White,Married,T3,N2,IIIA,Moderately differentiated,2,Regional,75,Positive,Negative,21,4,54,1,1,0
+56,Other,Married,T2,N2,IIIA,Moderately differentiated,2,Regional,26,Positive,Positive,24,5,49,0,0,0
+63,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,21,Positive,Positive,3,1,65,0,0,0
+49,Black,Separated,T2,N3,IIIC,Well differentiated,1,Distant,27,Positive,Positive,23,22,14,1,1,1
+61,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,21,Positive,Positive,5,3,82,0,0,0
+64,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,14,Positive,Positive,1,1,90,0,0,0
+52,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,30,Positive,Positive,12,1,59,0,0,0
+68,White,Single ,T1,N1,IIA,Moderately differentiated,2,Regional,15,Positive,Positive,29,1,64,0,0,0
+69,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,8,Positive,Negative,10,1,88,0,0,0
+62,White,Married,T1,N3,IIIC,Poorly differentiated,3,Regional,15,Positive,Negative,12,11,23,1,1,1
+62,White,Married,T2,N1,IIB,Well differentiated,1,Regional,28,Positive,Positive,19,1,89,0,0,0
+43,White,Married,T4,N3,IIIC,Undifferentiated, anaplastic; Grade IV,Regional,59,Negative,Positive,16,10,55,0,0,0
+62,Other,Married,T2,N1,IIB,Moderately differentiated,2,Regional,21,Positive,Negative,2,1,86,0,0,0
+52,White,Married,T1,N1,IIA,Poorly differentiated,3,Regional,5,Positive,Negative,18,2,83,0,0,0
+55,White,Married,T2,N3,IIIC,Poorly differentiated,3,Regional,22,Positive,Positive,24,24,47,1,1,1
+37,White,Single ,T4,N3,IIIC,Moderately differentiated,2,Distant,70,Positive,Positive,24,17,102,0,0,0
+68,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,23,Positive,Positive,16,1,87,0,0,0
+52,White,Married,T3,N3,IIIC,Moderately differentiated,2,Regional,75,Positive,Positive,40,32,73,0,0,0
+63,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,18,Positive,Positive,25,1,88,0,0,0
+45,White,Married,T1,N1,IIA,Poorly differentiated,3,Regional,20,Negative,Negative,18,2,37,1,1,1
+45,White,Married,T2,N3,IIIC,Moderately differentiated,2,Regional,24,Positive,Positive,17,14,49,0,0,0
+47,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,30,Negative,Negative,32,2,92,0,0,0
+59,White,Divorced,T1,N2,IIIA,Moderately differentiated,2,Regional,20,Positive,Positive,51,4,79,0,0,0
+55,White,Single ,T2,N3,IIIC,Moderately differentiated,2,Regional,38,Positive,Positive,22,10,84,0,0,0
+47,White,Married,T3,N1,IIIA,Poorly differentiated,3,Regional,79,Positive,Positive,14,3,62,0,0,0
+62,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,7,Positive,Positive,16,1,62,0,0,0
+64,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,10,Positive,Positive,5,3,35,1,1,1
+61,White,Married,T2,N1,IIB,Poorly differentiated,3,Regional,25,Positive,Positive,39,1,92,0,0,0
+61,White,Widowed,T1,N1,IIA,Moderately differentiated,2,Regional,14,Positive,Positive,26,2,69,0,0,0
+44,White,Married,T1,N1,IIA,Poorly differentiated,3,Regional,17,Positive,Positive,4,1,100,0,0,0
+60,White,Divorced,T2,N1,IIB,Poorly differentiated,3,Regional,25,Negative,Negative,10,1,62,0,0,0
+62,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,19,Positive,Positive,17,1,106,0,0,0
+39,White,Married,T3,N1,IIIA,Poorly differentiated,3,Regional,63,Positive,Positive,18,2,61,0,0,0
+58,Black,Single ,T1,N1,IIA,Moderately differentiated,2,Regional,11,Positive,Positive,16,2,78,0,0,0
+52,White,Single ,T1,N1,IIA,Poorly differentiated,3,Regional,11,Positive,Positive,1,1,89,0,0,0
+40,Black,Married,T1,N1,IIA,Moderately differentiated,2,Regional,16,Positive,Positive,1,1,66,0,0,0
+32,White,Married,T1,N1,IIA,Poorly differentiated,3,Regional,19,Positive,Positive,24,3,99,0,0,0
+43,White,Married,T1,N1,IIA,Poorly differentiated,3,Regional,13,Positive,Positive,11,1,59,0,0,0
+55,White,Widowed,T2,N2,IIIA,Moderately differentiated,2,Regional,39,Positive,Positive,9,5,56,0,0,0
+65,White,Married,T1,N3,IIIC,Moderately differentiated,2,Regional,16,Positive,Positive,26,20,66,1,1,0
+55,White,Married,T1,N1,IIA,Poorly differentiated,3,Regional,20,Positive,Positive,7,1,52,0,0,0
+56,White,Married,T2,N3,IIIC,Poorly differentiated,3,Distant,23,Negative,Negative,24,24,105,0,0,0
+44,Other,Married,T2,N2,IIIA,Well differentiated,1,Regional,25,Positive,Positive,11,5,102,0,0,0
+49,White,Married,T1,N1,IIA,Well differentiated,1,Regional,18,Positive,Positive,20,1,94,0,0,0
+62,White,Married,T2,N3,IIIC,Moderately differentiated,2,Regional,22,Positive,Negative,30,28,101,0,0,0
+46,Black,Single ,T3,N2,IIIA,Poorly differentiated,3,Regional,100,Negative,Negative,5,5,7,1,1,1
+67,Other,Married,T1,N1,IIA,Well differentiated,1,Regional,15,Positive,Positive,3,1,103,0,0,0
+60,White,Divorced,T3,N1,IIIA,Well differentiated,1,Regional,80,Positive,Negative,13,2,77,0,0,0
+57,White,Married,T3,N2,IIIA,Moderately differentiated,2,Regional,75,Positive,Positive,13,4,88,0,0,0
+40,White,Married,T3,N1,IIIA,Poorly differentiated,3,Regional,100,Positive,Positive,11,1,66,0,0,0
+52,White,Married,T1,N1,IIA,Poorly differentiated,3,Regional,13,Positive,Positive,11,2,93,0,0,0
+56,White,Divorced,T1,N1,IIA,Moderately differentiated,2,Regional,20,Positive,Negative,15,1,100,0,0,0
+56,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,40,Positive,Positive,21,1,92,0,0,0
+59,White,Single ,T2,N2,IIIA,Undifferentiated, anaplastic; Grade IV,Regional,40,Negative,Negative,10,9,33,1,1,1
+56,White,Married,T2,N3,IIIC,Moderately differentiated,2,Regional,26,Positive,Positive,16,14,98,0,0,0
+49,White,Divorced,T2,N1,IIB,Moderately differentiated,2,Regional,25,Positive,Positive,12,2,63,0,0,0
+53,White,Married,T2,N1,IIB,Poorly differentiated,3,Regional,26,Positive,Positive,23,2,61,1,1,0
+36,Other,Married,T3,N2,IIIA,Poorly differentiated,3,Regional,90,Positive,Positive,17,4,52,0,0,0
+35,Black,Single ,T2,N2,IIIA,Poorly differentiated,3,Regional,25,Negative,Negative,26,4,77,0,0,0
+47,White,Single ,T2,N1,IIB,Moderately differentiated,2,Regional,38,Positive,Negative,15,2,75,0,0,0
+64,White,Married,T1,N1,IIA,Well differentiated,1,Regional,20,Positive,Positive,17,1,83,0,0,0
+58,Black,Married,T2,N1,IIB,Moderately differentiated,2,Regional,35,Positive,Positive,13,2,50,0,0,0
+48,White,Married,T1,N1,IIA,Poorly differentiated,3,Regional,20,Positive,Positive,12,1,88,0,0,0
+48,White,Married,T4,N3,IIIC,Poorly differentiated,3,Distant,36,Negative,Negative,17,12,9,1,1,1
+52,White,Married,T2,N2,IIIA,Moderately differentiated,2,Regional,30,Positive,Positive,12,6,52,0,0,0
+56,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,15,Positive,Negative,19,1,70,0,0,0
+63,White,Divorced,T1,N1,IIA,Moderately differentiated,2,Regional,13,Positive,Negative,3,1,23,1,1,1
+44,White,Married,T3,N2,IIIA,Moderately differentiated,2,Regional,60,Positive,Positive,17,5,65,0,0,0
+59,White,Married,T3,N2,IIIA,Moderately differentiated,2,Regional,65,Positive,Positive,12,8,41,0,0,1
+59,White,Single ,T1,N1,IIA,Moderately differentiated,2,Regional,11,Positive,Positive,20,2,59,0,0,0
+59,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,16,Positive,Positive,13,1,81,0,0,0
+46,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,15,Positive,Positive,8,1,47,0,0,0
+64,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,17,Positive,Positive,12,2,61,0,0,0
+46,White,Married,T1,N1,IIA,Well differentiated,1,Regional,16,Positive,Positive,10,3,78,0,0,0
+51,White,Single ,T2,N2,IIIA,Poorly differentiated,3,Regional,30,Positive,Positive,37,4,81,0,0,0
+68,White,Single ,T1,N1,IIA,Moderately differentiated,2,Regional,15,Positive,Positive,22,1,97,0,0,0
+57,White,Divorced,T1,N1,IIA,Poorly differentiated,3,Regional,6,Negative,Negative,2,1,68,0,0,0
+64,White,Married,T2,N1,IIB,Poorly differentiated,3,Regional,30,Positive,Positive,17,3,104,0,0,0
+60,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,22,Positive,Negative,10,1,58,0,0,0
+44,White,Divorced,T1,N3,IIIC,Poorly differentiated,3,Regional,20,Positive,Positive,13,10,58,0,0,0
+54,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,31,Negative,Negative,14,1,63,0,0,0
+59,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,12,Positive,Positive,2,1,58,0,0,0
+39,Black,Divorced,T2,N1,IIB,Moderately differentiated,2,Regional,30,Negative,Negative,9,1,25,1,1,1
+61,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,8,Positive,Positive,2,1,98,0,0,0
+53,White,Married,T1,N1,IIA,Well differentiated,1,Regional,9,Positive,Positive,15,1,100,0,0,0
+47,White,Married,T1,N1,IIA,Moderately differentiated,2,Regional,5,Positive,Positive,5,1,102,0,0,0
+69,White,Single ,T1,N1,IIA,Moderately differentiated,2,Regional,18,Positive,Positive,13,1,78,0,0,0
+57,White,Single ,T1,N2,IIIA,Moderately differentiated,2,Regional,10,Positive,Positive,21,6,49,0,0,0
+50,White,Married,T3,N2,IIIA,Moderately differentiated,2,Regional,55,Positive,Negative,16,6,86,1,1,0
+52,White,Married,T2,N1,IIB,Moderately differentiated,2,Regional,40,Negative,Negative,4,2,40,1,1,1
+66,White,Single ,T2,N2,IIIA,Moderately differentiated,2,Regional,50,Positive,Positive,17,4,63,0,0,0
+54,Other,Divorced,T2,N1,IIB,Well differentiated,1,Regional,40,Positive,Positive,25,1,73,0,0,0
